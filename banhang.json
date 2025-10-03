@@ -1,0 +1,39 @@
+{
+  "nhanvien": [
+    { "id": "NV01", "ten": "Nguyen Van A" },
+    { "id": "NV02", "ten": "Tran Thi B" },
+    { "id": "NV03", "ten": "Le Van C" }
+  ],
+  "sanpham": [
+    { "id": "SP01", "ten": "Áo thun", "gia": 120000 },
+    { "id": "SP02", "ten": "Quần jean", "gia": 350000 },
+    { "id": "SP03", "ten": "Áo sơ mi", "gia": 220000 },
+    { "id": "SP04", "ten": "Giày sneaker", "gia": 650000 }
+  ],
+  "banhang": [
+    { "thang": 1, "nhanvien": "NV01", "sanpham": "SP01", "soluong": 25 },
+    { "thang": 1, "nhanvien": "NV02", "sanpham": "SP03", "soluong": 15 },
+    { "thang": 2, "nhanvien": "NV01", "sanpham": "SP02", "soluong": 12 },
+    { "thang": 2, "nhanvien": "NV03", "sanpham": "SP04", "soluong": 8 },
+    { "thang": 3, "nhanvien": "NV02", "sanpham": "SP01", "soluong": 20 },
+    { "thang": 3, "nhanvien": "NV03", "sanpham": "SP03", "soluong": 10 },
+    { "thang": 4, "nhanvien": "NV01", "sanpham": "SP04", "soluong": 5 },
+    { "thang": 4, "nhanvien": "NV02", "sanpham": "SP02", "soluong": 14 },
+    { "thang": 5, "nhanvien": "NV03", "sanpham": "SP01", "soluong": 18 },
+    { "thang": 5, "nhanvien": "NV01", "sanpham": "SP03", "soluong": 22 },
+    { "thang": 6, "nhanvien": "NV02", "sanpham": "SP04", "soluong": 9 },
+    { "thang": 6, "nhanvien": "NV03", "sanpham": "SP02", "soluong": 16 },
+    { "thang": 7, "nhanvien": "NV01", "sanpham": "SP01", "soluong": 30 },
+    { "thang": 7, "nhanvien": "NV02", "sanpham": "SP02", "soluong": 12 },
+    { "thang": 8, "nhanvien": "NV03", "sanpham": "SP03", "soluong": 25 },
+    { "thang": 8, "nhanvien": "NV01", "sanpham": "SP04", "soluong": 6 },
+    { "thang": 9, "nhanvien": "NV02", "sanpham": "SP01", "soluong": 28 },
+    { "thang": 9, "nhanvien": "NV03", "sanpham": "SP02", "soluong": 13 },
+    { "thang": 10, "nhanvien": "NV01", "sanpham": "SP03", "soluong": 19 },
+    { "thang": 10, "nhanvien": "NV02", "sanpham": "SP04", "soluong": 7 },
+    { "thang": 11, "nhanvien": "NV03", "sanpham": "SP01", "soluong": 21 },
+    { "thang": 11, "nhanvien": "NV01", "sanpham": "SP02", "soluong": 17 },
+    { "thang": 12, "nhanvien": "NV02", "sanpham": "SP03", "soluong": 20 },
+    { "thang": 12, "nhanvien": "NV03", "sanpham": "SP04", "soluong": 11 }
+  ]
+}
